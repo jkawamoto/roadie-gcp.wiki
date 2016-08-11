@@ -1,0 +1,1 @@
+© [Junpei Kawamoto](https://www.jkawamoto.info/) | [Little Kitune studio](https://www.littlekitune.org/)
